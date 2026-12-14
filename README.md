@@ -5,6 +5,8 @@ A native Linux/AmigaOS4 port of Star Trek: Voyager — Elite Force — the singl
 
 No game data is included. You need your own copy of the retail game (GOG release, original CD + patches, or an existing PC install).
 
+Tested on Ubuntu 24.04.5 LST with AMD Ryzen 5 PRO 4650U with Radeon Graphic x12 and 16GO
+
 Launch a game with this commandline:
 ./liliumvoyhm.x86_64 +set r_fullscreen 0 +set r_colorbits 0 +set r_depthbits 0 +set r_stencilbits 0 +set cl_renderer opengl2
 
